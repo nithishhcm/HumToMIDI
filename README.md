@@ -1,3 +1,8 @@
+![License](https://img.shields.io/badge/license-MIT-informational)
+![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python&logoColor=white)
+![Librosa](https://img.shields.io/badge/Librosa-Audio_Analysis-brightgreen)
+![PrettyMIDI](https://img.shields.io/badge/PrettyMIDI-MIDI_Support-orange)
+![Tkinter](https://img.shields.io/badge/GUI-Tkinter-yellow)
 # 🎵 Audio-to-MIDI Converter
 
 > **Convert monophonic audio recordings into MIDI files using DSP-based pitch tracking and algorithmic note segmentation.**
@@ -67,6 +72,7 @@ pip install -r requirements.txt
 | `pytest`     | Test runner                                    |
 
 ---
+
 
 ## 🚀 Usage
 
@@ -229,4 +235,20 @@ Vibrato (periodic pitch oscillation at 4–8 Hz) can cause the segmenter to frag
 - **YIN**: de Cheveigné, A., & Kawahara, H. (2002). *YIN, a Fundamental Frequency Estimator for Speech and Music*. JASA.
 - **librosa**: McFee, B., et al. (2015). *librosa: Audio and Music Signal Analysis in Python*. SciPy.
 - **PrettyMIDI**: Raffel, C., & Ellis, D. P. W. (2014). *Intuitive Analysis, Creation and Manipulation of MIDI Data with pretty_midi*. ISMIR Late-Breaking.
-"# HumToMIDI" 
+"# HumToMIDI"
+
+## GUI
+
+<img width="1192" height="997" alt="image" src="https://github.com/user-attachments/assets/048c00e4-4f92-4b46-964b-aad5b7994f03" />
+
+## WORKING
+
+<img width="1195" height="982" alt="image" src="https://github.com/user-attachments/assets/fbca3d5d-fdd3-4ed1-8928-ba71db8b6758" />
+
+## VISULAIZATION
+
+<img width="1153" height="658" alt="image" src="https://github.com/user-attachments/assets/04dc40e0-a857-41a7-9f29-ac3b80b6b180" />
+
+
+
+
