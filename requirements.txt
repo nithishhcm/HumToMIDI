@@ -1,0 +1,19 @@
+# Audio-to-MIDI Converter — Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core audio processing
+librosa>=0.10.0          # Audio loading, pitch tracking (pYIN), feature extraction
+soundfile>=0.12.0        # Audio I/O backend for librosa (reads wav, flac, ogg)
+
+# MIDI generation
+pretty_midi>=0.2.10      # Create and manipulate MIDI files
+
+# Numerical / DSP
+numpy>=1.24.0            # Array operations, signal generation
+scipy>=1.10.0            # Median filtering for vibrato smoothing
+
+# Visualization
+matplotlib>=3.7.0        # Pitch contour and piano-roll plotting
+
+# Testing
+pytest>=7.0.0            # Test runner
